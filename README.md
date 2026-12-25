@@ -4,6 +4,12 @@ ActionX is an enterprise-grade financial operations control tower for processing
 
 ---
 
+
+https://github.com/user-attachments/assets/734f3e9e-5905-4947-975b-f6d0f9c4e236
+
+
+
+
 ## Key Architecture & Features
 
 ### 1. Enterprise GenAI Architecture (RAG + MCP + LangGraph)
