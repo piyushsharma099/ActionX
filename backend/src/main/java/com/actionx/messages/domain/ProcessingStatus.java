@@ -1,0 +1,17 @@
+package com.actionx.messages.domain;
+
+public enum ProcessingStatus {
+    RECEIVED,
+    PARSING,
+    PARSING_FAILED,
+    STRUCTURALLY_VALIDATED,
+    PARSED,
+    VALIDATING,
+    SECURITY_VALIDATION,
+    SECURITY_VALIDATION_FAILED,
+    DUPLICATE_CHECK,
+    BUSINESS_VALIDATED,
+    ACCEPTED,
+    PROCESSED,
+    FAILED
+}

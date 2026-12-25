@@ -1,0 +1,15 @@
+.idea/
+.vscode/
+*.iml
+
+backend/target/
+frontend/node_modules/
+frontend/dist/
+scratch
+
+.env
+.env.*
+!.env.example
+*.log
+summary.md
+
